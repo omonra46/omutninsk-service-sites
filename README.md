@@ -21,7 +21,7 @@ python -m http.server 5173
 
 Фотографии — иллюстрации, не снимки этих компаний:
 
-- Мастерская: [Wolfgang Stief, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Reparieren_und_Basteln_(29983460260).jpg), CC0 1.0.
+- Мастерская: [Wolfgang Stief, Flickr](https://www.flickr.com/photos/52924836@N00/29983460260), CC0 1.0.
 - Автохолод: [nenad53, Flickr](https://www.flickr.com/photos/202780880@N02/54590638971), CC BY 2.0; указание автора и лицензии есть на странице.
 
 Обе фотографии загружаются с внешних сайтов, поэтому для их отображения нужен интернет.
